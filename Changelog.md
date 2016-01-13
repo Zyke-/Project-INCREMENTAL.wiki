@@ -4,23 +4,23 @@
 - Redesigned the navigation bar
 - Added icons for the achievements
 
-### 0.3.0 Update
+### 0.3.0
 - Added the Achievements Tab
 - Implemented Achievements
 - Implemented a new notification system (Notie.js by Jared Reich)
 - Fixed an issue with the save file saving money as NaN
 
-### 0.2.2 Update
+### 0.2.2
 - Added the navigation bar
 - Added Achievements and the Achievements Page
 - Fixed a few issues with the CSS
 
-### 0.2.0 Update
+### 0.2.0
 - Added the Tooltips Framework
 - Fixed E-Sports not working proprely
 - Fixed typos
 
-### 0.1.8 Update
+### 0.1.8
 - Added Corporations
 - Added E-Sports
 - Fixed a few saving issues
