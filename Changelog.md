@@ -1,3 +1,12 @@
+### 0.4.0
+- Started the implementation for hackers
+- Increased E-Sports Investments base cost from 1,000 to 2,500
+- Reworked the money incremental function to be more efficient
+- Removed the FeelsBadMan easter egg
+- Fixed the Loading function (once again)
+- Fixed the $/s toolstips displaying the money per 100ms instead of 1s
+- Other graphical fixes
+
 ### 0.3.3
 - Made the Load function available from the start
 - Made big numbers easier to read
