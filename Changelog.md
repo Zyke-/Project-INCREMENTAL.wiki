@@ -1,4 +1,8 @@
-### 0.4.0
+### 0.4.2 Update
+- Fully implemented hackers
+- Added an income per second label
+- Made the next milestone number a number with commas
+- Reworked the 'get' and 'current' Labels positioning### 0.4.0
 - Started the implementation for hackers
 - Increased E-Sports Investments base cost from 1,000 to 2,500
 - Reworked the money incremental function to be more efficient
