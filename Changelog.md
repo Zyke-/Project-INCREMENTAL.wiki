@@ -1,4 +1,4 @@
-### 0.4.2 Update
+### 0.4.2
 - Fully implemented hackers
 - Added an income per second label
 - Made the next milestone number a number with commas
