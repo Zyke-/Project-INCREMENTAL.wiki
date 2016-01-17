@@ -1,3 +1,13 @@
+### 0.4.3 Update
+- Added Hacker Tooltips with their respective info
+- Added more hackers
+- Added Hacker Achievement: "Technically Legal"
+- Added Random E-Sports team victory of 1/4096 to win 250,000$ (every second depending on how many teams you own, maxing at 50)
+- When loading hackers from a previous save, it only loads wether they were bought or not, instead of overwriting the whole object.
+- Fixed the Current label position
+- Added shadows to HTML Objects
+- Made the milestone and achievement console messages more visible
+
 ### 0.4.2
 - Fully implemented hackers
 - Added an income per second label
