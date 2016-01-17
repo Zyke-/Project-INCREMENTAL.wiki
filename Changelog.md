@@ -1,4 +1,4 @@
-### 0.4.3 Update
+### 0.4.3
 - Added Hacker Tooltips with their respective info
 - Added more hackers
 - Added Hacker Achievement: "Technically Legal"
